@@ -1,0 +1,19 @@
+name = "fquant-ts"
+version = "0.1.0"
+license = "MIT"
+author = "fquant-ts contributors"
+description = "Time-series analytics for quantitative finance in modern Fortran: a translation of the timeseries module of gs-quant"
+keywords = ["finance", "time series", "statistics", "econometrics", "technical analysis"]
+
+[build]
+auto-executables = false
+auto-tests = true
+auto-examples = true
+
+[library]
+source-dir = "src"
+
+[fortran]
+implicit-typing = false
+implicit-external = false
+source-form = "free"

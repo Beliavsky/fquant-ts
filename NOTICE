@@ -1,0 +1,13 @@
+fquant-ts
+
+The modules fquant_ts_core, fquant_ts_statistics, fquant_ts_econometrics,
+fquant_ts_technicals, fquant_ts_analysis, fquant_ts_algebra and fquant_ts_datetime
+are a Fortran translation of the gs_quant.timeseries package of gs-quant
+(https://github.com/goldmansachs/gs-quant), with changes: the functions were
+rewritten in Fortran for series with integer dates, and the functions that need
+the Marquee service were left out. gs-quant is licensed under the Apache License,
+Version 2.0 (see LICENSE-gs-quant), and its NOTICE file reads:
+
+gs-quant
+Copyright 2018-2019 Goldman Sachs
+This product contains code copyright Scott Weinstein, licensed under Apache 2.0 license
